@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#0b0f17" />
+  <title>Macro Arena · 五维宏观交易员圆桌历史复盘实验室</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%233b82f6'/%3E%3Cstop offset='100%25' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='800' font-size='28' fill='%23fff'%3EMA%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark">MA</div>
+        <div class="brand-text">
+          <div class="brand-title">Macro Arena<span class="brand-title-ext"> · 交易员圆桌复盘实验室</span></div>
+          <div class="brand-sub" id="top-meta">加载 5 年跨资产与官方 CFTC 数据中...</div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" id="main-nav" aria-label="主导航">
+        <button class="nav-tab active" data-view="blind">
+          <span class="nav-ico" aria-hidden="true">🎲</span>
+          <span class="nav-lbl-full">历史盲盒</span>
+          <span class="nav-lbl-short">盲盒</span>
+        </button>
+        <button class="nav-tab" data-view="timeline">
+          <span class="nav-ico" aria-hidden="true">🕰️</span>
+          <span class="nav-lbl-full">5年时间轴复盘</span>
+          <span class="nav-lbl-short">时间轴</span>
+        </button>
+        <button class="nav-tab" data-view="live">
+          <span class="nav-ico" aria-hidden="true">📡</span>
+          <span class="nav-lbl-full">当下实战</span>
+          <span class="nav-lbl-short">实战</span>
+        </button>
+        <button class="nav-tab" data-view="journal">
+          <span class="nav-ico" aria-hidden="true">📒</span>
+          <span class="nav-lbl-full">战绩与大神竞技场</span>
+          <span class="nav-lbl-short">战绩</span>
+        </button>
+      </nav>
+
+      <div class="topbar-actions">
+        <label class="analyst-picker">
+          <span class="analyst-picker-lbl text-xs text-muted">主视角</span>
+          <select id="global-analyst-sel" class="select analyst-sel"></select>
+        </label>
+        <button class="btn btn-sm" id="btn-refresh" title="从 CFTC & Yahoo 拉取最新官方周报与跨资产行情">🔄 刷新</button>
+        <button class="btn btn-sm" id="btn-theme" title="切换浅色/深色主题">🌓</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- VIEW 1: 历史盲盒 -->
+    <section id="view-blind" class="stack"></section>
+
+    <!-- VIEW 2: 5 年时间轴自由复盘 -->
+    <section id="view-timeline" class="stack hidden"></section>
+
+    <!-- VIEW 3: 当下实战 -->
+    <section id="view-live" class="stack hidden"></section>
+
+    <!-- VIEW 4: 战绩本 & 大神竞技场 -->
+    <section id="view-journal" class="stack hidden"></section>
+  </main>
+
+  <div id="toast" class="toast hidden"></div>
+
+    <script src="./static-engine.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

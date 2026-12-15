@@ -1,0 +1,19 @@
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs & temp files
+*.log
+*.tmp
+tmp/
+.env
+.env.*
+node_modules/
+
+# Keep personal local betting journal private (not pushed to public repo)
+data/journal.json
