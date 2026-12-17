@@ -2390,12 +2390,12 @@
   }
 
   async function init() {
-    const savedTheme = localStorage.getItem('macro-arena-theme') || 'dark';
+    const savedTheme = localStorage.getItem('macro-arena-theme-v2') || 'light';
     applyTheme(savedTheme);
     $('#btn-theme').onclick = () => {
       const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       applyTheme(next);
-      localStorage.setItem('macro-arena-theme', next);
+      localStorage.setItem('macro-arena-theme-v2', next);
     };
 
     $$('#main-nav .nav-tab').forEach(b => {
